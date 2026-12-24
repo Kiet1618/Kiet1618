@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Kiet Tran — Full-Stack Software Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="52%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0f3d3e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="85%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="15%" cy="85%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#glow1)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="17" fill="none" stroke="url(#accent)" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Top decorative bar -->
+  <rect x="64" y="42" width="68" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Name -->
+  <text x="64" y="114" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1">
+    Kiet Tran
+  </text>
+
+  <!-- Subtitle -->
+  <text x="64" y="154" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="500">
+    Full-Stack Software Engineer  ·  Java / Spring Boot  ·  Distributed Data  ·  DevOps  ·  Web3
+  </text>
+
+  <!-- Highlight Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">
+    <rect x="64" y="182" width="224" height="32" rx="16" fill="#1e293b" stroke="#2dd4bf" stroke-opacity="0.5"/>
+    <text x="176" y="203" fill="#5eead4" text-anchor="middle">UIT Honors · GPA 3.5/4.0</text>
+
+    <rect x="302" y="182" width="198" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="401" y="203" fill="#7dd3fc" text-anchor="middle">IEEE Published Author</text>
+
+    <rect x="514" y="182" width="212" height="32" rx="16" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5"/>
+    <text x="620" y="203" fill="#c7d2fe" text-anchor="middle">Ho Chi Minh City, VN</text>
+  </g>
+
+  <!-- Right-side subtle decorative code glyph -->
+  <g opacity="0.16" fill="none" stroke="url(#accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 1030 92 L 990 130 L 1030 168"/>
+    <path d="M 1110 92 L 1150 130 L 1110 168"/>
+    <path d="M 1084 78 L 1056 182"/>
+  </g>
+</svg>
