@@ -15,6 +15,9 @@
   <a href="mailto:ngokiet3207@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <a href="https://ieeexplore.ieee.org/document/10569505/">
+    <img src="https://img.shields.io/badge/IEEE_Paper-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE Paper" />
+  </a>
   <a href="https://github.com/Kiet1618">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
@@ -35,7 +38,7 @@ engineering_focus:
   - Distributed Data & Search: Apache Kafka, Apache Spark, Elasticsearch (ES)
   - DevOps & Cloud Native: Kubernetes (k8s / k9s), Docker
   - Frontend & Web3: TypeScript, Next.js, React, Solidity, Foundry (ERC-4337)
-research: Published IEEE Scientific Research Paper
+research: Published IEEE Research Paper (https://ieeexplore.ieee.org/document/10569505/)
 portfolio: https://kiettran.vercel.app/
 ```
 
@@ -44,7 +47,7 @@ portfolio: https://kiettran.vercel.app/
 ### Education & Publications
 
 - **University of Information Technology (UIT — VNU-HCM)** — *Graduated with Honors (Loại Giỏi), GPA **3.5 / 4.0***
-- **IEEE Scientific Publication** — *Author of a peer-reviewed research paper published on **IEEE*** *(paper title & DOI link coming soon)*
+- **IEEE Scientific Publication** — *Published on **IEEE Xplore*** → [View Paper (Document #10569505)](https://ieeexplore.ieee.org/document/10569505/)
 
 ---
 
