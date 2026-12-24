@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=720&lines=Full-Stack+Engineer+%C2%B7+Java+%C2%B7+Spring+Boot+%C2%B7+TypeScript;Data+%26+Search+%C2%B7+Apache+Kafka+%C2%B7+Apache+Spark+%C2%B7+Elasticsearch;DevOps+%26+Cloud+%C2%B7+Kubernetes+(k8s%2Fk9s)+%C2%B7+Docker;UIT+Honors+(GPA+3.5%2F4.0)+%C2%B7+IEEE+Published+Author" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=720&lines=Full-Stack+Software+Engineer;Building+Scalable+Backend+%26+Distributed+Systems;Cloud-Native+DevOps+%26+Web3+Infrastructure;UIT+Honors+(GPA+3.5%2F4.0)+%C2%B7+IEEE+Published+Author" alt="Typing SVG" />
   </a>
 </p>
 
@@ -36,7 +36,7 @@ location: Ho Chi Minh City, Vietnam
 engineering_focus:
   - Backend & Microservices: Java, Spring Boot, NestJS, Node.js, Kotlin
   - Distributed Data & Search: Apache Kafka, Apache Spark, Elasticsearch (ES)
-  - DevOps & Cloud Native: Kubernetes (k8s / k9s), Docker
+  - DevOps & Cloud Native: Kubernetes (k8s / k9s), Helm, Docker
   - Frontend & Web3: TypeScript, Next.js, React, Solidity, Foundry (ERC-4337)
 research: Published IEEE Research Paper (https://ieeexplore.ieee.org/document/10569505/)
 portfolio: https://kiettran.vercel.app/
@@ -57,7 +57,7 @@ portfolio: https://kiettran.vercel.app/
 | :--- | :--- |
 | **Backend & Microservices** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-20232A?style=for-the-badge&logo=express&logoColor=white) |
 | **Data, Streaming & Search** | ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white) |
-| **DevOps & Cloud** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![k9s](https://img.shields.io/badge/k9s-0F172A?style=for-the-badge&logo=kubernetes&logoColor=2DD4BF) ![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) |
+| **DevOps & Cloud** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white) ![k9s](https://img.shields.io/badge/k9s-0F172A?style=for-the-badge&logo=kubernetes&logoColor=2DD4BF) ![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) |
 | **Frontend & Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) |
 | **Blockchain & Web3** | ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white) ![Foundry](https://img.shields.io/badge/Foundry-0F172A?style=for-the-badge&logo=rust&logoColor=2DD4BF) ![Hardhat](https://img.shields.io/badge/Hardhat-1E1E1E?style=for-the-badge&logo=ethereum&logoColor=F7DF1E) ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white) |
 
