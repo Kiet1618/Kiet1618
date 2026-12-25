@@ -46,7 +46,7 @@ portfolio: https://kiettran.vercel.app/
 
 ### Education & Publications
 
-- **University of Information Technology (UIT — VNU-HCM)** — *Graduated with Honors (Loại Giỏi), GPA **3.5 / 4.0***
+- **University of Information Technology (UIT — VNU-HCM)** — *Graduated with Honors, GPA **3.5 / 4.0***
 - **IEEE Scientific Publication** — *Published on **IEEE Xplore*** → [View Paper (Document #10569505)](https://ieeexplore.ieee.org/document/10569505/)
 
 ---
