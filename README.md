@@ -17,6 +17,9 @@
   <a href="https://kiettran.vercel.app/resume">
     <img src="https://img.shields.io/badge/Resume_/_CV-4ba7e5?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
   </a>
+  <a href="https://www.linkedin.com/in/kiet1618/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="mailto:kiettran1618@gmail.com">
     <img src="https://img.shields.io/badge/Email-d94b3d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -48,6 +51,7 @@ engineering_focus:
 research: IEEE ICCAE 2024 (https://ieeexplore.ieee.org/document/10569505/)
 portfolio: https://kiettran.vercel.app/
 resume: https://kiettran.vercel.app/resume
+linkedin: https://www.linkedin.com/in/kiet1618/
 ```
 
 ---
