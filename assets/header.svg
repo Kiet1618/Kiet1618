@@ -1,63 +1,167 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Kiet Tran — Full-Stack Software Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Kiet Tran — Full-Stack Software Engineer">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1120"/>
-      <stop offset="52%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#0f3d3e"/>
+    <linearGradient id="ghibliSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ba7e5"/>
+      <stop offset="62%" stop-color="#9ad8f8"/>
+      <stop offset="100%" stop-color="#e3f6ff"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="50%" stop-color="#2dd4bf"/>
-      <stop offset="100%" stop-color="#818cf8"/>
+    <linearGradient id="farHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7bc97a"/>
+      <stop offset="100%" stop-color="#4e9e5c"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="85%" cy="20%" r="45%">
-      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glow2" cx="15%" cy="85%" r="42%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1"/>
-    </pattern>
+    <linearGradient id="nearHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#53ad60"/>
+      <stop offset="100%" stop-color="#2c7544"/>
+    </linearGradient>
+    <linearGradient id="glassCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#f6fcf8" stop-opacity="0.86"/>
+    </linearGradient>
+    <clipPath id="roundedFrame">
+      <rect x="0" y="0" width="1200" height="320" rx="22" ry="22"/>
+    </clipPath>
+    <style>
+      @keyframes cloudDriftSlow {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(22px); }
+      }
+      @keyframes cloudDriftMid {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(-18px); }
+      }
+      @keyframes catBob {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-2px); }
+      }
+      @keyframes tailWag {
+        0%, 100% { transform: rotate(0deg); }
+        50% { transform: rotate(7deg); }
+      }
+      .cloud-a { animation: cloudDriftSlow 11s ease-in-out infinite; }
+      .cloud-b { animation: cloudDriftMid 14s ease-in-out infinite; }
+      .pixel-cat { animation: catBob 2.6s ease-in-out infinite; }
+      .cat-tail { transform-origin: 1020px 236px; animation: tailWag 2.2s ease-in-out infinite; }
+    </style>
   </defs>
 
-  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
-  <rect width="1200" height="260" rx="18" fill="url(#glow1)"/>
-  <rect width="1200" height="260" rx="18" fill="url(#glow2)"/>
-  <rect x="1" y="1" width="1198" height="258" rx="17" fill="none" stroke="url(#accent)" stroke-opacity="0.35" stroke-width="1.5"/>
+  <g clip-path="url(#roundedFrame)">
+    <!-- Blue Ghibli Sky -->
+    <rect width="1200" height="320" fill="url(#ghibliSky)"/>
 
-  <!-- Top decorative bar -->
-  <rect x="64" y="42" width="68" height="4" rx="2" fill="url(#accent)"/>
+    <!-- Warm Sun Glow -->
+    <circle cx="1065" cy="64" r="46" fill="#fff9d6" opacity="0.55"/>
+    <circle cx="1065" cy="64" r="24" fill="#fffef2" opacity="0.92"/>
 
-  <!-- Name -->
-  <text x="64" y="114" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1">
-    Kiet Tran
-  </text>
+    <!-- Fluffy White Cumulus Clouds -->
+    <g class="cloud-a" fill="#ffffff" opacity="0.93">
+      <ellipse cx="140" cy="66" rx="70" ry="28"/>
+      <ellipse cx="195" cy="58" rx="52" ry="26"/>
+      <ellipse cx="95" cy="72" rx="44" ry="20"/>
+      <ellipse cx="775" cy="58" rx="76" ry="28"/>
+      <ellipse cx="835" cy="50" rx="56" ry="25"/>
+      <ellipse cx="720" cy="66" rx="46" ry="20"/>
+    </g>
+    <g class="cloud-b" fill="#ffffff" opacity="0.86">
+      <ellipse cx="975" cy="112" rx="64" ry="23"/>
+      <ellipse cx="1028" cy="105" rx="48" ry="20"/>
+      <ellipse cx="932" cy="118" rx="40" ry="17"/>
+    </g>
 
-  <!-- Subtitle -->
-  <text x="64" y="154" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500">
-    Full-Stack Software Engineer  ·  Distributed Systems  ·  Cloud &amp; Web3
-  </text>
+    <!-- Far Meadow Hill -->
+    <path d="M0 232 Q280 182 590 226 T1200 206 L1200 320 L0 320 Z" fill="url(#farHill)"/>
 
-  <!-- Highlight Pills -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">
-    <rect x="64" y="182" width="224" height="32" rx="16" fill="#1e293b" stroke="#2dd4bf" stroke-opacity="0.5"/>
-    <text x="176" y="203" fill="#5eead4" text-anchor="middle">UIT Honors · GPA 3.5/4.0</text>
+    <!-- Near Sunlit Meadow Hill -->
+    <path d="M0 264 Q360 228 730 260 T1200 238 L1200 320 L0 320 Z" fill="url(#nearHill)"/>
 
-    <rect x="302" y="182" width="198" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
-    <text x="401" y="203" fill="#7dd3fc" text-anchor="middle">IEEE Published Author</text>
+    <!-- Pixel Wildflowers on Meadow -->
+    <g shape-rendering="crispEdges">
+      <rect x="780" y="274" width="6" height="6" fill="#fff3b0"/>
+      <rect x="812" y="286" width="5" height="5" fill="#ffffff"/>
+      <rect x="854" y="268" width="6" height="6" fill="#ffd166"/>
+      <rect x="892" y="290" width="5" height="5" fill="#ff9b85"/>
+      <rect x="1084" y="278" width="6" height="6" fill="#fff3b0"/>
+      <rect x="1120" y="266" width="6" height="6" fill="#ffffff"/>
+      <rect x="1152" y="286" width="5" height="5" fill="#ffd166"/>
+    </g>
 
-    <rect x="514" y="182" width="212" height="32" rx="16" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5"/>
-    <text x="620" y="203" fill="#c7d2fe" text-anchor="middle">Ho Chi Minh City, VN</text>
-  </g>
+    <!-- Pixel Black Cat Sitting on the Meadow (Right Side) -->
+    <g class="pixel-cat" shape-rendering="crispEdges">
+      <!-- Ground Shadow -->
+      <ellipse cx="994" cy="272" rx="42" ry="8" fill="#18472a" opacity="0.35"/>
 
-  <!-- Right-side subtle decorative code glyph -->
-  <g opacity="0.16" fill="none" stroke="url(#accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M 1030 92 L 990 130 L 1030 168"/>
-    <path d="M 1110 92 L 1150 130 L 1110 168"/>
-    <path d="M 1084 78 L 1056 182"/>
+      <!-- Tail -->
+      <g class="cat-tail">
+        <rect x="1020" y="242" width="12" height="8" fill="#1b221e"/>
+        <rect x="1028" y="232" width="10" height="12" fill="#1b221e"/>
+        <rect x="1034" y="218" width="8" height="16" fill="#1b221e"/>
+        <rect x="1030" y="210" width="8" height="10" fill="#1b221e"/>
+      </g>
+
+      <!-- Ears -->
+      <rect x="962" y="180" width="10" height="14" fill="#1b221e"/>
+      <rect x="966" y="184" width="4" height="6" fill="#e5989b"/>
+      <rect x="1002" y="180" width="10" height="14" fill="#1b221e"/>
+      <rect x="1004" y="184" width="4" height="6" fill="#e5989b"/>
+
+      <!-- Head -->
+      <rect x="958" y="192" width="58" height="34" fill="#1b221e"/>
+      <rect x="964" y="188" width="46" height="6" fill="#1b221e"/>
+
+      <!-- Golden Eyes -->
+      <rect x="968" y="204" width="10" height="10" fill="#ffd166"/>
+      <rect x="973" y="206" width="4" height="8" fill="#1b221e"/>
+      <rect x="970" y="205" width="3" height="3" fill="#ffffff"/>
+
+      <rect x="996" y="204" width="10" height="10" fill="#ffd166"/>
+      <rect x="1001" y="206" width="4" height="8" fill="#1b221e"/>
+      <rect x="998" y="205" width="3" height="3" fill="#ffffff"/>
+
+      <!-- Nose & Whiskers -->
+      <rect x="985" y="215" width="4" height="3" fill="#f4a2a6"/>
+      <rect x="946" y="210" width="10" height="2" fill="#2c3832"/>
+      <rect x="948" y="216" width="8" height="2" fill="#2c3832"/>
+      <rect x="1018" y="210" width="10" height="2" fill="#2c3832"/>
+      <rect x="1018" y="216" width="8" height="2" fill="#2c3832"/>
+
+      <!-- Red Ribbon Collar -->
+      <rect x="964" y="226" width="46" height="6" fill="#d94b3d"/>
+      <rect x="984" y="230" width="6" height="6" fill="#ffd166"/>
+
+      <!-- Body -->
+      <rect x="962" y="232" width="54" height="34" fill="#1b221e"/>
+      <rect x="958" y="242" width="62" height="24" fill="#1b221e"/>
+
+      <!-- Paws -->
+      <rect x="966" y="264" width="14" height="8" fill="#2c3530"/>
+      <rect x="994" y="264" width="14" height="8" fill="#2c3530"/>
+    </g>
+
+    <!-- Frosted Glass Info Card -->
+    <rect x="44" y="42" width="760" height="236" rx="22" fill="url(#glassCard)" stroke="#ffffff" stroke-width="2"/>
+
+    <!-- Eyebrow -->
+    <text x="82" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2d7a4f" letter-spacing="1.6">
+      HO CHI MINH CITY, VIETNAM  ·  @KIET1618
+    </text>
+
+    <!-- Name -->
+    <text x="82" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#16221c">
+      Kiet Tran
+    </text>
+
+    <!-- Role -->
+    <text x="82" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#235c3f">
+      Full-Stack Software Engineer
+    </text>
+
+    <!-- Stack Line -->
+    <text x="82" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#42544b">
+      Java · Spring Boot · React · Kafka · Spark · Kubernetes · Hyperledger Besu
+    </text>
+
+    <!-- Credentials Pill Line -->
+    <text x="82" y="252" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="600" fill="#2d7a4f">
+      UIT Honors (GPA 3.5) · IEEE #10569505 · NAT-TEST N3 · kiettran.vercel.app
+    </text>
   </g>
 </svg>

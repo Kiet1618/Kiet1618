@@ -4,27 +4,27 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=720&lines=Full-Stack+Software+Engineer;Building+Scalable+Backend+%26+Distributed+Systems;Cloud-Native+DevOps+%26+Web3+Infrastructure;UIT+Honors+(GPA+3.5%2F4.0)+%C2%B7+IEEE+Published+Author" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=2D7A4F&center=true&vCenter=true&width=720&lines=Full-Stack+Software+Engineer+%40+Apollo;Java+%C2%B7+Spring+Boot+%C2%B7+React+%C2%B7+Kafka+%C2%B7+Kubernetes;Hyperledger+Besu+%C2%B7+GraphSense+%C2%B7+Real-Time+Web;UIT+Honors+(GPA+3.5)+%C2%B7+IEEE+%2310569505+%C2%B7+NAT-TEST+N3" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://kiettran.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-2d7a4f?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://kiettran.vercel.app/resume">
-    <img src="https://img.shields.io/badge/Resume_/_CV-235c3f?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
+    <img src="https://img.shields.io/badge/Resume_/_CV-4ba7e5?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
   </a>
   <a href="mailto:kiettran1618@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-d94b3d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://ieeexplore.ieee.org/document/10569505/">
-    <img src="https://img.shields.io/badge/IEEE_Paper-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE Paper" />
+    <img src="https://img.shields.io/badge/IEEE_Paper-2374ab?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE Paper" />
   </a>
   <a href="https://github.com/Kiet1618">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-1c2420?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Kiet1618&label=PROFILE%20VIEWS&color=06b6d4&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Kiet1618&label=PROFILE%20VIEWS&color=2d7a4f&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
@@ -104,12 +104,12 @@ resume: https://kiettran.vercel.app/resume
 ### GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kiet1618&theme=tokyonight" alt="Kiet1618 Profile Details" width="96%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kiet1618&theme=vue" alt="Kiet1618 Profile Details" width="96%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kiet1618&theme=tokyonight" alt="Kiet1618 Stats" width="47%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kiet1618&theme=tokyonight" alt="Kiet1618 Top Languages" width="47%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kiet1618&theme=vue" alt="Kiet1618 Stats" width="47%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kiet1618&theme=vue" alt="Kiet1618 Top Languages" width="47%" />
 </p>
 
 <p align="center">
