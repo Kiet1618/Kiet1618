@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=2D7A4F&center=true&vCenter=true&width=720&lines=Full-Stack+Software+Engineer+%40+Apollo;NestJS+%C2%B7+Node.js+%C2%B7+React+%C2%B7+Java+%C2%B7+Kafka+%C2%B7+Spark;Hyperledger+Besu+%C2%B7+GraphSense+%C2%B7+Real-Time+Web;UIT+Honors+(GPA+3.5)+%C2%B7+IEEE+ICCAE+2024+%C2%B7+NAT-TEST+N3" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=2D7A4F&center=true&vCenter=true&width=720&lines=Full-Stack+Software+Engineer+%40;NestJS+%C2%B7+Node.js+%C2%B7+React+%C2%B7+Java+%C2%B7+Kafka+%C2%B7+Spark;Hyperledger+Besu+%C2%B7+GraphSense+%C2%B7+Real-Time+Web;UIT+Honors+(GPA+3.5)+%C2%B7+IEEE+ICCAE+2024+%C2%B7+NAT-TEST+N3" alt="Typing SVG" />
   </a>
 </p>
 
@@ -38,7 +38,7 @@
 
 ```yaml
 name: Kiet Tran (@Kiet1618)
-role: Full-Stack Software Engineer @ Apollo
+role: Full-Stack Software Engineer
 education: B.S. — University of Information Technology (UIT, VNU-HCM, 2020–2026) · Honors (GPA 3.5 / 4.0)
 certifications: Japanese Language NAT-TEST N3 (11/2026)
 location: Ho Chi Minh City, Vietnam
