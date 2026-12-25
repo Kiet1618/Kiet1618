@@ -45,7 +45,7 @@ engineering_focus:
   - Distributed Data & Search: Apache Kafka, Apache Spark, Elasticsearch (ES), Redis, Cassandra
   - DevOps & Cloud Native: Kubernetes (k8s / k9s), Helm, Docker, CI/CD
   - Blockchain & Analytics: Hyperledger Besu, GraphSense, Solidity, Foundry (ERC-4337)
-research: Published IEEE Research Paper (https://ieeexplore.ieee.org/document/10569505/)
+research: IEEE ICCAE 2024 (https://ieeexplore.ieee.org/document/10569505/)
 portfolio: https://kiettran.vercel.app/
 resume: https://kiettran.vercel.app/resume
 ```
@@ -55,7 +55,7 @@ resume: https://kiettran.vercel.app/resume
 ### Education, Research & Certifications
 
 - **University of Information Technology (UIT — VNU-HCM)** *(2020 – 2026)* — *Graduated with Honors, GPA **3.5 / 4.0***
-- **IEEE Scientific Publication** — *Published on **IEEE Xplore*** → [View Paper (Document #10569505)](https://ieeexplore.ieee.org/document/10569505/)
+- **IEEE Scientific Publication** — *Published in **2024 16th International Conference on Computer and Automation Engineering (ICCAE)*** → [View Paper on IEEE Xplore (#10569505)](https://ieeexplore.ieee.org/document/10569505/)
 - **Japanese Language NAT-TEST N3 (Level 3Q)** *(11/2026)*
 
 ---
