@@ -12,7 +12,10 @@
   <a href="https://kiettran.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="mailto:ngokiet3207@gmail.com">
+  <a href="https://kiettran.vercel.app/resume">
+    <img src="https://img.shields.io/badge/Resume_/_CV-235c3f?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
+  </a>
+  <a href="mailto:kiettran1618@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://ieeexplore.ieee.org/document/10569505/">
@@ -30,24 +33,28 @@
 
 ```yaml
 name: Kiet Tran (@Kiet1618)
-role: Full-Stack Software Engineer
-education: B.S. — University of Information Technology (UIT, VNU-HCM) · Honors (GPA 3.5 / 4.0)
+role: Full-Stack Software Engineer @ Apollo
+education: B.S. — University of Information Technology (UIT, VNU-HCM, 2020–2026) · Honors (GPA 3.5 / 4.0)
+certifications: Japanese Language NAT-TEST N3 (11/2026)
 location: Ho Chi Minh City, Vietnam
 engineering_focus:
   - Backend & Microservices: Java, Spring Boot, NestJS, Node.js, Kotlin, WebSocket / Socket.IO
+  - Frontend & Real-Time UI: React, TypeScript, Next.js, Interactive Graphs & Financial Web Apps
   - Distributed Data & Search: Apache Kafka, Apache Spark, Elasticsearch (ES), Redis, Cassandra
   - DevOps & Cloud Native: Kubernetes (k8s / k9s), Helm, Docker, CI/CD
-  - Frontend & Web3: TypeScript, Next.js, React, Solidity, Hyperledger Besu, GraphSense, Foundry (ERC-4337)
+  - Blockchain & Analytics: Hyperledger Besu, GraphSense, Solidity, Foundry (ERC-4337)
 research: Published IEEE Research Paper (https://ieeexplore.ieee.org/document/10569505/)
 portfolio: https://kiettran.vercel.app/
+resume: https://kiettran.vercel.app/resume
 ```
 
 ---
 
-### Education & Publications
+### Education, Research & Certifications
 
-- **University of Information Technology (UIT — VNU-HCM)** — *Graduated with Honors, GPA **3.5 / 4.0***
+- **University of Information Technology (UIT — VNU-HCM)** *(2020 – 2026)* — *Graduated with Honors, GPA **3.5 / 4.0***
 - **IEEE Scientific Publication** — *Published on **IEEE Xplore*** → [View Paper (Document #10569505)](https://ieeexplore.ieee.org/document/10569505/)
+- **Japanese Language NAT-TEST N3 (Level 3Q)** *(11/2026)*
 
 ---
 
