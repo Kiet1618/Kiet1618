@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Kiet Tran — Full-Stack Software Engineer" width="100%" />
+  <a href="https://kiettran.vercel.app/">
+    <img src="./assets/header.svg" alt="Kiet Tran — Full-Stack Software Engineer" width="100%" />
+  </a>
 </p>
 
 <p align="center">
@@ -113,5 +115,7 @@ resume: https://kiettran.vercel.app/resume
 </p>
 
 <p align="center">
-  <img src="./assets/footer.svg" alt="Kiet Tran Footer" width="100%" />
+  <a href="https://kiettran.vercel.app/">
+    <img src="./assets/footer.svg" alt="Kiet Tran Footer" width="100%" />
+  </a>
 </p>
