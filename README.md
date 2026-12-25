@@ -104,12 +104,12 @@ resume: https://kiettran.vercel.app/resume
 ### GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kiet1618&theme=vue" alt="Kiet1618 Profile Details" width="96%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kiet1618&theme=transparent" alt="Kiet1618 Profile Details" width="96%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kiet1618&theme=vue" alt="Kiet1618 Stats" width="47%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kiet1618&theme=vue" alt="Kiet1618 Top Languages" width="47%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kiet1618&theme=transparent" alt="Kiet1618 Stats" width="47%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kiet1618&theme=transparent" alt="Kiet1618 Top Languages" width="47%" />
 </p>
 
 <p align="center">
